@@ -31,7 +31,7 @@
 31-The goal of testing is to find defects in the software?1|SE|easy
 32-"The system allows users to log in" is a non-functional requirement?0|SE|easy
 33-Maintenance happens after the software is delivered?1|SE|easy
-34-A use case diagram shows how users interact with the system?1|Software Engineering|easy
+34-A use case diagram shows how users interact with the system?1|SE|easy
 35-In Scrum, a Sprint usually lasts a full year?0|SE|easy
 36-A functional requirement describes what a system should do?1|SE|easy
 37-A prototype can help developers understand user requirements before building the final system?1|SE|easy
@@ -44,7 +44,7 @@
 44-In the Waterfall model, testing is typically performed after implementation?1|SE|hard
 45-Black-box testing focuses on system functionality without requiring knowledge of internal code structure?1|SE|hard
 46-In Agile development, working software is considered more important than comprehensive documentation?1|SE|hard
-47-High coupling between software modules generally makes maintenance easier?0|SEg|hard
+47-High coupling between software modules generally makes maintenance easier?0|SE|hard
 48-The main purpose of software refactoring is to improve internal code structure without changing its external behavior?1|SE|hard
 49-In Scrum, a Sprint Review is used to inspect the completed work and discuss future adaptations?1|SE|hard
 50-An AI agent perceives its environment through sensors?1|AI|easy
