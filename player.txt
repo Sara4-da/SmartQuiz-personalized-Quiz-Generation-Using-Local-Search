@@ -1,0 +1,4 @@
+User Name: sarah,Score: 9,Correct Answers: 9,Wrong Answers: 1
+User Name: sara,Score: 15,Correct Answers: 15,Wrong Answers: 10
+User Name: aya,Score: 14,Correct Answers: 14,Wrong Answers: 11
+User Name: sarah,Score: 14,Correct Answers: 14,Wrong Answers: 11
