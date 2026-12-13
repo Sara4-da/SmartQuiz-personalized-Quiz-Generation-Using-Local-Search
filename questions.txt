@@ -1,0 +1,74 @@
+1-Html is a Programming Language Used to Write Conditions And Loops?0|Web|easy 
+2-Css is Used to Style Web Pages?1|Web|easy
+3-The <a> Tag is Used to Create Hyperlinks?1|Web|easy 
+4-The <br> Tag Requires a Closing Tag </br>?0|Web|easy 
+5-A Abrowser  is a  program That Displays Web Pages The Used?1|Web|easy 
+6-By Default, <h6> is Larger Than <h1>?0|Web|easy 
+7-URL Stands For Uniform Resource Locator?1|Web|easy 
+8-<img src="cat.jpg" alt="cat"> displays an image with alternative text?1|Web|easy 
+9-HTTPS Encrypts Data Between The Browser And The Server?1|Web|easy 
+10-Status Code 404 Means an Internal Server Error?0|Web|easy 
+11-CSS stands for Cascading Style Sheets?1|Web|easy 
+12-HTML is used to create the structure of web pages?1|Web|easy 
+13-HTTP is a stateful protocol that automatically remembers the user between requests?0|Web|hard
+14-An id selector has higher specificity than a class selector?1|Web|hard
+15-localStorage data is deleted automatically when the browser closes?0|Web|hard
+16-DNS translates domain names into IP addresses?1|Web|hard
+17-The output of console.log(typeof null) is "object"?1|Web|hard
+18-0 == "0" is true, but 0 === "0" is false?1|Web|hard
+19-HTTPS encrypts communication between the browser and server?1|Web|hard
+20-JSON is a markup language like HTML?0|Web|hard
+21-With box-sizing: content-box, an element with width: 100px, padding: 10px and border: 0 has a visible width of 100px?0|Web|hard
+22-POST requests are always encrypted, even when using HTTP?0|Web|hard
+23-Client-side validation completely eliminates the need for server-side validation?0|Web|hard
+24-REST APIs must use JSON for all communication?0|Web|hard
+25-Cookies can be configured with the HttpOnly attribute to prevent JavaScript access?1|Web|hard
+26-Software engineering is only about writing code?0|SE|easy
+27-SDLC stands for Software Development Life Cycle?1|SE|easy
+28-Requirements gathering usually comes before design?1|SE|easy
+29-In the classic Waterfall model, phases are done sequentially?1|SE|easy
+30-Agile does not allow requirement changes during the project?0|SE|easy
+31-The goal of testing is to find defects in the software?1|SE|easy
+32-"The system allows users to log in" is a non-functional requirement?0|SE|easy
+33-Maintenance happens after the software is delivered?1|SE|easy
+34-A use case diagram shows how users interact with the system?1|Software Engineering|easy
+35-In Scrum, a Sprint usually lasts a full year?0|SE|easy
+36-A functional requirement describes what a system should do?1|SE|easy
+37-A prototype can help developers understand user requirements before building the final system?1|SE|easy
+38-Verification checks whether the software meets user needs, while Validation checks whether it was built according to specifications?0|SE|hard
+39-Regression testing is performed to ensure that new changes have not introduced defects into existing functionality?1|SE|hard
+40-High cohesion and low coupling are generally desirable software design principles?1|SE|hard
+41-Black-box testing requires knowledge of the internal source code of the software?0|SE|hard
+42-In Scrum, the Product Owner is responsible for ordering items in the Product Backlog?1|SE|hard
+43-Coupling measures the relationship between elements within a single software module?0|SE|hard
+44-In the Waterfall model, testing is typically performed after implementation?1|SE|hard
+45-Black-box testing focuses on system functionality without requiring knowledge of internal code structure?1|SE|hard
+46-In Agile development, working software is considered more important than comprehensive documentation?1|SE|hard
+47-High coupling between software modules generally makes maintenance easier?0|SEg|hard
+48-The main purpose of software refactoring is to improve internal code structure without changing its external behavior?1|SE|hard
+49-In Scrum, a Sprint Review is used to inspect the completed work and discuss future adaptations?1|SE|hard
+50-An AI agent perceives its environment through sensors?1|AI|easy
+51-An agent uses actuators to perform actions in its environment?1|AI|easy
+52-PEAS stands for Performance Measure, Environment, Actuators, and Sensors?1|AI|easy
+53-A rational agent always chooses an action that maximizes its expected performance?1|AI|easy
+54-The initial state describes where the search process begins?1|AI|easy
+55-A goal test determines whether the current state is a goal state?1|AI|easy
+56-State space contains all possible states reachable in a problem?1|AI|easy
+57-Hill Climbing is a local search algorithm?1|AI|easy
+58-Minimax is commonly used in two-player competitive games?1|AI|easy
+69-Alpha-Beta Pruning changes the final decision of the Minimax algorithm?0|AI|easy
+60-Optimization algorithms aim to find the best solution according to an objective function?1|AI|easy
+61-An agent must always have complete information about its environment?0|AI|easy
+62-A local search algorithm typically maintains a complete path from the initial state to the current state?0|AI|hard
+63-Hill Climbing can get stuck at a local maximum even when a better global maximum exists?1|AI|hard
+64-Simulated Annealing can sometimes accept a worse state to escape local optima?1|AI|hard
+65-In Simulated Annealing, the probability of accepting a worse solution generally decreases as temperature decreases?1|AI|hard
+66-A global maximum is always the same as a local maximum?0|AI|hard
+67-The branching factor represents the number of possible successors of a state?1|AI|hard
+68-In a search problem, the transition model describes the result of applying an action to a state?1|AI|hard
+69-The path cost function measures the total cost of a sequence of actions?1|AI|hard
+70-A rational agent always achieves the best possible outcome in every situation?0|AI|hard
+71-Alpha-Beta Pruning can reduce the number of nodes evaluated by Minimax without changing its optimal decision?1|AI|hard
+72-In Alpha-Beta Pruning, alpha represents the best value found so far for MAX?1|AI|hard
+73-In Alpha-Beta Pruning, beta represents the best value found so far for MAX?0|AI|hard
+74-The effectiveness of Alpha-Beta Pruning depends partly on the order in which nodes are examined?1|AI|hard
